@@ -1,0 +1,22 @@
+# Environment variables (API keys - keep private!)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp audio file created by gTTS
+temp.mp3
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
